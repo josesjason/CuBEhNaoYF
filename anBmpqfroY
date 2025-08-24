@@ -1,0 +1,13 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+selected_color = random.choice(colors)
+
+if selected_color == 'red':
+    print("The selected color is red.")
+elif selected_color == 'blue':
+    print("The selected color is blue.")
+else:
+    print("The selected color is neither red nor blue.")
+```
